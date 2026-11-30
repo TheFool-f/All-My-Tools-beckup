@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask 数据展示 · 动态加载</title>
+    <!-- 样式分离：引入独立 CSS 文件 -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📦 游戏数据看板</h1>
+            <p class="subtitle">数据源: <code>http://localhost:5000/load_data</code></p>
+        </header>
+
+        <!-- 两个固定卡片位置列表 (builder_troop_card_pos / home_troop_card_pos) -->
+        <div class="section">
+            <div class="section-header">
+                <h2>🏰 固定坐标组</h2>
+                <span class="badge" id="builder-count">0 个</span>
+                <span class="badge" id="home-count">0 个</span>
+            </div>
+            <div class="fixed-cards" id="fixedCards">
+                <!-- 动态插入 builder / home 卡片 -->
+            </div>
+        </div>
+
+        <!-- 动态测试项容器 (test1, test2, ...) 不定数量 -->
+        <div class="section">
+            <div class="section-header">
+                <h2>🧪 动态测试项</h2>
+                <span class="badge" id="test-count">0 个</span>
+            </div>
+            <div class="dynamic-tests" id="dynamicTests">
+                <!-- 动态生成 test 卡片 -->
+            </div>
+        </div>
+
+        <!-- 加载状态 / 错误提示 -->
+        <div id="message" class="message"></div>
+    </div>
+
+    <!-- ================= 编辑弹窗 ================= -->
+    <div class="modal-overlay" id="modalOverlay" style="display:none;">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="modalTitle">编辑坐标</h3>
+                <button class="modal-close" id="modalClose">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="bubble-list" id="bubbleList">
+                    <!-- 气泡由 JS 动态生成 -->
+                </div>
+                <div class="modal-hint">拖动气泡可排序，悬停显示删除按钮，点击 ＋ 添加坐标</div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-cancel" id="modalCancel">取消</button>
+                <button class="btn btn-confirm" id="modalConfirm">确定</button>
+            </div>
+        </div>
+    </div>
+    <!-- ============================================ -->
+
+    <!-- 脚本分离：引入独立 JS 文件 -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
