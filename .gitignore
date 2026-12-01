@@ -1,4 +1,5 @@
-/word-to-pdf/output/*
+word-to-pdf/output/*
 COC-script/coc-auto/coc-dark-auto/flask/__pycache__
 COC-script/coc-auto/coc-dark-auto/__pycache__
 COC-script/coc-timer/adb-commends.md
+tts&audio-convertion/settings.py
