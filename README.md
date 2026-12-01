@@ -2,7 +2,7 @@
 
 >SAYS FORHADE:
 
-**DONT USE TRANSLATOR STH . THEY ARE TOO STUPID , MAKEING THESE WORDS LIKE MY 'LAST-WORDS'.** 
+> **DONT USE TRANSLATOR STH . THEY ARE TOO STUPID , MAKEING THESE WORDS LIKE MY 'LAST-WORDS'.** 
 
 >I'm gonna gradually update all my tool-scripts to this repo.
  
@@ -11,15 +11,21 @@
 ---
 ---
 
-# Categories
-### COC-script
+# Categories 目录
+### COC-script 部落冲突游戏脚本
 - coc自动化与多账号倒计时可视化脚本
 - 发展方向：刷资源/自动增援兵/自动升级指定建筑内容
-## mouse-clicked-test
+## mouse-clicked-test 鼠标按钮检测
 - 多按钮鼠标检测，用于在脚本开发前确定各个鼠标按钮对象名称
 - 也可用于鼠标宏测试
-## tts&audio-conversion
-
+## tts&audio-conversion 音频转化与合成
+- tts文本转语音api，这里用的讯飞云语音api，别的一样的
+- 有多种音频转化：base64/mp3/wav 互相转化
+- **后续可以考虑给工具集成网站加上这个**
+## word-to-pdf  Word文档转PDF
+- 将word文档转为pdf
+- **后续可以考虑给工具集成网站加上这个**
+## 
  
  
  
