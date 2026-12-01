@@ -1,13 +1,58 @@
 ## ALL MY TOOLS
 
-SAYS FORHADE:
+>SAYS FORHADE:
 
-DONT USE TRANSLATOR STH . THEY ARE TOO STUPID , MAKEING THESE WORDS LIKE MY 'LAST-WORDS'.
+**DONT USE TRANSLATOR STH . THEY ARE TOO STUPID , MAKEING THESE WORDS LIKE MY 'LAST-WORDS'.** 
 
 >I'm gonna gradually update all my tool-scripts to this repo.
  
- ### THEREA ARE PLENTY OF TOOLS I HAVE ON MY PC. FOR BACKING THOSE UP AND SHOWING THEM WHAT I CAN DO OR HAVE DONE ON PROGRAMMING, I DECIDED UPDATE ALL THOSE SCRIPTS ON GITHUB.
+> THEREA ARE PLENTY OF TOOLS I HAVE ON MY PC. FOR BACKING THOSE UP AND SHOWING THEM WHAT I CAN DO OR HAVE DONE ON PROGRAMMING, I DECIDED UPDATE ALL THOSE SCRIPTS ON GITHUB.
+---
+---
+---
+
+# Categories
+### COC-script
+- coc自动化与多账号倒计时可视化脚本
+- 发展方向：刷资源/自动增援兵/自动升级指定建筑内容
+## mouse-clicked-test
+- 多按钮鼠标检测，用于在脚本开发前确定各个鼠标按钮对象名称
+- 也可用于鼠标宏测试
+## tts&audio-conversion
+
  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+---
+---
+---
  IF YOU ARE CHECKING THIS. IF YOU R A TECK-STAFF IN SOME COMPANY. WAHT CAN I SAY MAN .......
  WE GOTTA PICK UP OUR LIVES .ISN'T IT =-=.
  ```
