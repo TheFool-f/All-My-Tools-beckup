@@ -4,7 +4,7 @@
 > - mp3
 > - 讯飞云语音api
 ---
-#### output与output2为实测数据
+#### output、output2、wav文件夹为实测数据
 ---
 ### python库转码音频，已有内容：
 - base64 --> wav
