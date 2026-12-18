@@ -3,3 +3,7 @@ COC-script/coc-auto/coc-dark-auto/flask/__pycache__
 COC-script/coc-auto/coc-dark-auto/__pycache__
 COC-script/coc-timer/adb-commends.md
 tts&audio-conversion/settings.py
+file-share/rust-version/target/*
+file-share/py-version/build/*
+file-share/py-version/LANFileShare_PC.spec
+
